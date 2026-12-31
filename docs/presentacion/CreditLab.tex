@@ -1,0 +1,78 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{fontspec}
+\setsansfont{Noto Sans}
+\definecolor{ink}{HTML}{152944}
+\definecolor{blue}{HTML}{164DA0}
+\definecolor{paper}{HTML}{F7F7F2}
+\definecolor{sky}{HTML}{A8E4FF}
+\setbeamercolor{normal text}{fg=ink,bg=paper}
+\setbeamertemplate{navigation symbols}{}
+\setbeamersize{text margin left=10mm,text margin right=10mm}
+\setbeamertemplate{footline}{\hspace{10mm}\scriptsize CreditLab MX\quad /\quad Yasser Vladimir Cruz Miranda\hfill 1.0.0\quad /\quad\insertframenumber\hspace{10mm}\vspace{4mm}}
+\newcommand{\topline}[1]{{\color{blue}\bfseries\small #1}\par\medskip}
+\newcommand{\headlineX}[1]{{\Large\bfseries #1}\par\bigskip}
+\newcommand{\statX}[1]{{\color{blue}\Large\bfseries #1}\par\smallskip}
+\newcommand{\coverX}[2]{
+\begin{frame}
+\begin{columns}[c,onlytextwidth]
+\begin{column}{.40\textwidth}
+\topline{FINTECH / DATA SCIENCE}
+{\LARGE\bfseries CreditLab MX}\par\medskip
+{\large\bfseries #1}\par\medskip
+\small #2
+\end{column}
+\begin{column}{.57\textwidth}\includegraphics[width=\linewidth]{inicio.png}\end{column}
+\end{columns}
+\end{frame}}
+\newcommand{\blocksX}[6]{
+\begin{columns}[t,onlytextwidth]
+\begin{column}{.3\textwidth}\statX{#1}\small #2\end{column}
+\begin{column}{.3\textwidth}\statX{#3}\small #4\end{column}
+\begin{column}{.3\textwidth}\statX{#5}\small #6\end{column}
+\end{columns}\bigskip}
+\begin{document}
+\coverX{¿Me alcanza para pagar?}{Un simulador que muestra cuándo falta dinero, aunque al cierre del mes alcance. Funciona sin conexión y conserva los importes en el dispositivo.}
+\begin{frame}
+\topline{01 / DISEÑO DEL PRODUCTO}
+\headlineX{Una decisión cambia cuando miras las fechas}
+\blocksX{\$500}{Saldo inicial de un hogar ficticio.}{−\$2,000}{Saldo el día 5, después de pagar \$2,500.}{\$5,500}{Saldo el día 15, tras recibir \$7,500.}
+\small Implementé un calendario de movimientos en centavos y 10,000 escenarios reproducibles. El usuario puede comparar reservas y simular retrasos durante 3, 6 o 12 meses.\par\medskip
+\textbf{Recorrido de demostración}\quad Inicio $\rightarrow$ Simulador $\rightarrow$ Escenarios.
+\end{frame}
+\begin{frame}
+\topline{02 / VALIDACIÓN TEMPORAL}
+\headlineX{¿Qué aprendí al evaluar los modelos en otro año?}
+\blocksX{90,102}{Hogares de 2022 para entrenar, con validación agrupada.}{91,414}{Hogares distintos para evaluar en 2024.}{0.6306}{ROC-AUC del modelo ampliado de Gradient Boosting.}
+\small Evalué si el gasto monetario trimestral superaba el ingreso corriente. La capacidad de distinguir hogares fue limitada. El laboratorio presenta errores por grupo y evita emitir decisiones crediticias individuales.\par\medskip
+\scriptsize Fuente: INEGI, ENIGH 2022 y 2024. Cálculos propios con factores de expansión.
+\end{frame}
+\begin{frame}
+\topline{03 / INGENIERÍA}
+\headlineX{Del microdato a una interfaz que explica sus límites}
+\textbf{Datos y modelos}\quad Python, scikit-learn, MLflow y DVC. Registro de experimentos, modelos recuperables e indicadores agregados.\par\bigskip
+\textbf{Producto}\quad React y TypeScript, lectura sencilla y detallada, navegación por teclado, texto ampliado y alto contraste.\par\bigskip
+\textbf{Entrega}\quad FastAPI, OpenAPI, contenedor y pruebas de regresión. La web funciona sin consultar datos personales en un servidor.
+\end{frame}
+\coverX{Can I pay on time?}{An offline simulator that shows when cash runs short, even in a month that ends with money left over. Budget entries stay on the device.}
+\begin{frame}
+\topline{01 / PRODUCT DESIGN}
+\headlineX{Payment timing can change a decision}
+\blocksX{\$500}{Starting balance for a fictional household, in MXN.}{−\$2,000}{Balance on day 5 after a \$2,500 payment.}{\$5,500}{Balance on day 15 after receiving \$7,500.}
+\small I built a cash-flow calendar using integer cents and 10,000 reproducible scenarios. Users can compare cash buffers and simulate delays over 3, 6 or 12 months.\par\medskip
+\textbf{Demo path}\quad Inicio $\rightarrow$ Simulador $\rightarrow$ Escenarios.
+\end{frame}
+\begin{frame}
+\topline{02 / TEMPORAL VALIDATION}
+\headlineX{How well did the models transfer to another year?}
+\blocksX{90,102}{Households for training with grouped validation in 2022.}{91,414}{Other households for evaluation in 2024.}{0.6306}{ROC-AUC for the expanded Gradient Boosting model.}
+\small I evaluated whether quarterly monetary spending exceeded current income. Discrimination was modest. The dashboard reports group errors and avoids individual lending decisions.\par\medskip
+\scriptsize Source: INEGI, ENIGH 2022 and 2024. Survey-weighted estimates.
+\end{frame}
+\begin{frame}
+\topline{03 / ENGINEERING}
+\headlineX{From survey records to a transparent interface}
+\textbf{Data and models}\quad Python, scikit-learn, MLflow and DVC for experiment tracking, reloadable models and aggregate indicators.\par\bigskip
+\textbf{Product}\quad React and TypeScript, plain and detailed reading modes, keyboard access, large text and high contrast.\par\bigskip
+\textbf{Delivery}\quad FastAPI, OpenAPI, a container image and regression tests. The web app works without sending personal budgets to a server.
+\end{frame}
+\end{document}

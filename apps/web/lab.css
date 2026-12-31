@@ -1,0 +1,41 @@
+.lab{padding-bottom:48px}
+.lab>p{max-width:72ch;font-size:1.1em}
+.labIntro{display:grid;grid-template-columns:1fr 1.25fr;gap:6%;background:var(--wash);padding:clamp(16px,3vw,32px);margin:24px 0;border-radius:16px}
+.labIntro>*{min-width:0}
+.lab nav{justify-content:flex-start;margin-bottom:18px}
+.lab label{font-weight:bold;display:block;max-width:28em}
+.lab select{display:block;width:100%;font-size:1em;margin:8px 0 16px}
+.labLine{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;text-align:left}
+.lab .modelRow{margin:6px 0;width:100%}
+.lab article h2{margin:0 0 14px}
+.lab .finding{border-left:4px solid var(--brand);padding:10px 16px;margin:18px 0;background:var(--paper)}
+.labRates,.factor{margin:14px 0}
+.meter{margin:4px 0 10px;height:10px;border-radius:2px;background:#ccdcd9}
+.meter i{display:block;height:100%;background:var(--brand)}
+.labRates>div+div i{background:#505098}
+.lab details{margin:16px 0}
+.lab summary{cursor:pointer;font-weight:650;padding:12px 0}
+.lab :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.lab button[aria-pressed=true]{box-shadow:inset 0 -4px 0 #78dac2}
+.large .labIntro{display:block}
+@media(max-width:760px){.labIntro{display:block}.labIntro>div+div,.large .labIntro>div+div{margin-top:20px}.lab .finding{padding:10px}.lab select{padding-inline:4px}.lab nav button{flex:1 1 42%}}
+.lab .methods{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.lab .adjust{width:100%;table-layout:fixed;text-align:right;border-collapse:collapse}
+.adjust caption{text-align:left;font-weight:bold;margin:18px 0 8px}
+.adjust td,.adjust th{padding:12px 4px;border-bottom:1px solid var(--border)}
+.adjust th:first-child{text-align:left;width:36%}
+.cardList div{padding:16px 0;border-bottom:1px solid var(--border)}
+.cardList dt{font-weight:700}.cardList dd{margin:5px 0 0;color:var(--sub)}
+.lab .saveCard{margin-top:16px}
+@media(max-width:540px){.lab .adjust{display:block}.adjust caption{display:block}.adjust thead{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}.adjust tbody,.adjust tr{display:block}.adjust th:first-child{display:block;width:100%;border:0;padding-bottom:2px}.adjust td{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}.adjust td::before{content:attr(data-label);font-weight:600}.lab nav button{flex-basis:45%;padding-inline:6px}}
+#expenseStudy{overflow-wrap:anywhere}
+#expenseStudy .labIntro>*{min-width:0}
+#expenseStudy select{max-width:100%}
+#review{overflow-wrap:anywhere}
+#review select{max-width:100%}
+#review .labIntro>*{min-width:0}
+#experiments{overflow-wrap:anywhere}
+#experiments select{max-width:100%}
+#experiments ol{padding-left:1.6em}
+#experiments li{display:list-item;padding:10px 0;border-bottom:1px solid var(--border)}
+#experiments li b{display:block}

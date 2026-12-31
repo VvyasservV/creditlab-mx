@@ -1,0 +1,29 @@
+{
+  "name": "creditlab-mx",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite apps/web",
+    "test": "python3 -m unittest discover -s tests && node --test tests/*.test.mjs",
+    "build": "tsc --noEmit && vite build apps/web --base=./",
+    "release": "npm run build && node scripts/offline.mjs",
+    "test:ui": "node tests/home.mjs && node tests/browser.mjs",
+    "verify": "npm test && npm run release && npm run test:ui",
+    "prebuild": "node scripts/update.mjs --optional",
+    "indicadores": "node scripts/update.mjs"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18",
+    "@types/react-dom": "18",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.1",
+    "typescript": "5.9.3",
+    "vite": "6"
+  }
+}

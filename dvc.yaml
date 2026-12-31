@@ -1,0 +1,14 @@
+stages:
+  laboratorio06:
+    cmd: python -m research.lab06
+    deps:
+      - data/raw/enigh/22.zip
+      - data/raw/enigh/h.zip
+      - data_pipeline/hogares.py
+      - research/lab04.py
+      - research/lab05.py
+      - research/lab06.py
+      - research/ops.lock
+    outs:
+      - apps/web/lab06.json:
+          cache: false

@@ -1,0 +1,3 @@
+# Diseño del candidato 1.0
+
+Modo de uso operativo en las tres vistas. El simulador sigue el orden de una libreta de movimientos. El primer faltante, el saldo mínimo y el cierre mensual deben distinguirse con palabras y montos. La navegación principal usa subrayado y nombre. Fondo marfil, tinta azul noche, acento azul y coral reservado para destacar problemas de liquidez. Los controles tienen al menos 46 px de alto, foco visible y estados textuales. El mapa conserva su leyenda propia. Para lectura ampliada, usar una sola columna cuando los importes compitan con las etiquetas. Los informes deben funcionar sin red y conservar una alternativa de texto.

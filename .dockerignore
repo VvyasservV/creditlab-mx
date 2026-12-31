@@ -1,0 +1,12 @@
+**
+!package*.json
+!tsconfig.json
+!apps/
+!apps/web/
+!apps/web/*
+apps/web/dist
+!scripts/
+!scripts/update.mjs
+!api/
+!api/*.py
+!api/requirements.txt

@@ -1,0 +1,14 @@
+{
+ "prices": {
+  "period":"noviembre de 2026",
+  "release":"9 de diciembre de 2026",
+  "monthBP":78,
+  "yearBP":388,
+  "source":"https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/inpc/inpc_2q2026_12.pdf"
+ },
+ "rate": {
+  "release":"17 de diciembre de 2026",
+  "targetBP":625,
+  "source":"https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/%7B14AC4FB4-390E-3B0C-BA3D-C035E78959FF%7D.pdf"
+ }
+}

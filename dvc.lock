@@ -1,0 +1,38 @@
+schema: '2.0'
+stages:
+  laboratorio06:
+    cmd: python -m research.lab06
+    deps:
+    - path: data/raw/enigh/22.zip
+      hash: md5
+      md5: 6bd1e488d8693f157c95d48f36dfb9a8
+      size: 12542624
+    - path: data/raw/enigh/h.zip
+      hash: md5
+      md5: 7904943cc6e1b9219ed6d94f8eabd593
+      size: 13171058
+    - path: data_pipeline/hogares.py
+      hash: md5
+      md5: c3c428fea865b926f382daedb7f016d7
+      size: 2231
+    - path: research/lab04.py
+      hash: md5
+      md5: 577298f32041f4a7544b6e880f662f34
+      size: 5774
+    - path: research/lab05.py
+      hash: md5
+      md5: 4f24d54cc26d095ffafa5898dc0f10b6
+      size: 5722
+    - path: research/lab06.py
+      hash: md5
+      md5: f70b923cb599d55c1182cdccb2eff8ba
+      size: 4629
+    - path: research/ops.lock
+      hash: md5
+      md5: b935877b77e5198b0b28e87e60bd0e4f
+      size: 2733
+    outs:
+    - path: apps/web/lab06.json
+      hash: md5
+      md5: f84163110056893b3967389b56dda97c
+      size: 4815
